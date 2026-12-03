@@ -30,7 +30,7 @@ function layTrang_() {
     sh = ss.insertSheet(TEN_TRANG);
     sh.appendRow(COT);
     sh.setFrozenRows(1);
-    sh.getRange(1, 1, 1, COT.length).setFontWeight('bold').setBackground('#efe5d6');
+    sh.getRange(1, 1, 1, COT.length).setFontWeight('bold').setBackground('#efe3c2');
     sh.setColumnWidth(1, 150);
     sh.setColumnWidth(2, 180);
     sh.setColumnWidth(3, 420);
