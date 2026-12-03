@@ -72,10 +72,10 @@ window.WEDDING = {
   ],
 
   music: {
-    src: 'assets/audio/50-nam-ve-sau.mp3',
-    title: '50 Năm Về Sau',
-    volume: 0.85,   // âm lượng tối đa (0 → 1)
-    fadeIn: 6,      // số giây để nhạc to dần sau khi mở thiệp
+    src: 'assets/audio/Lucky_28s_to_end.mp3',
+    title: 'Lucky - Jason Mraz, Colbie Caillat',
+    volume: 0.95,   // âm lượng tối đa (0 → 1)
+    fadeIn: 2,      // số giây để nhạc to dần sau khi mở thiệp
     startAt: 0      // phát từ giây thứ… của bài
   },
 
